@@ -319,11 +319,11 @@
 
         layer_mac_mods {
             bindings = <
-&trans  &trans  &trans        &trans  &trans       &trans  &trans                                                           &trans     &trans  &trans           &trans  &trans        &trans  &trans
-&none   &trans  &trans        &trans  &trans       &trans  &trans                                                           &trans     &trans  &trans           &trans  &trans        &trans  &none
-&trans  &trans  &lhm LCTRL S  &trans  &lhm LGUI F  &trans  &trans  &trans  &trans                &trans             &trans  &kp LC(A)  &trans  &rhm LEFT_GUI J  &trans  &rhm LCTRL L  &trans  &trans
-&trans  &trans  &trans        &trans  &trans       &trans                  &trans                &trans                                &trans  &trans           &trans  &trans        &trans  &trans
-&trans  &trans  &trans        &trans  &trans               &trans  &trans  &kp_or_meh 0 TAB      &kp_or_smeh 0 DEL  &trans  &trans             &trans           &trans  &trans        &trans  &trans
+&kp LS(LG(NUMBER_4))  &trans  &trans        &trans  &trans       &trans  &trans                                                           &trans     &trans  &trans           &trans  &trans        &trans  &trans
+&none                 &trans  &trans        &trans  &trans       &trans  &trans                                                           &trans     &trans  &trans           &trans  &trans        &trans  &none
+&trans                &trans  &lhm LCTRL S  &trans  &lhm LGUI F  &trans  &trans  &trans  &trans                &trans             &trans  &kp LC(A)  &trans  &rhm LEFT_GUI J  &trans  &rhm LCTRL L  &trans  &trans
+&trans                &trans  &trans        &trans  &trans       &trans                  &trans                &trans                                &trans  &trans           &trans  &trans        &trans  &trans
+&trans                &trans  &trans        &trans  &trans               &trans  &trans  &kp_or_meh 0 TAB      &kp_or_smeh 0 DEL  &trans  &trans             &trans           &trans  &trans        &trans  &trans
             >;
         };
 
